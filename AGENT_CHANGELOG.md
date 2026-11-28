@@ -627,3 +627,9 @@ Rollback:
 - 使用 AGENTS.md，读取 AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动时工作区干净。按手动验收覆盖规则未运行自动检查或视觉验收，预览未动，无提交/推送/部署。AGENTS.md 未修改。
 - 回滚：移除新文章及对应数据记录，恢复九页原数据缓存版本。
 
+
+## 2026-11-28 — 一些思绪《Exit》
+- 从用户 Exit-20261128.docx 新增 article-exit-20261128.html，保留正文段落，日期 2026-11-28，补写杯底注释；更新 BAR_POSTS 与九个实际 content.js 消费页缓存版本。
+- 使用 AGENTS.md，读取 AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动时工作区干净。按手动验收覆盖规则未运行自动或视觉验收，现有预览未动，无提交/推送/部署。AGENTS.md 未修改。
+- 回滚：移除新文章及对应记录，恢复九页原数据缓存版本。
+

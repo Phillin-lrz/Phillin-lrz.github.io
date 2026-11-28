@@ -2,6 +2,14 @@ window.BAR_TAGS = ["生活日志", "一些思绪", "种草安利", "吧台札记
 
 window.BAR_POSTS = [
   {
+    id: "exit-20261128",
+    title: "Exit",
+    tag: "一些思绪",
+    publishedAt: "2026-11-28",
+    summary: "从走廊尽头的安全出口灯，想到未读完的书、抽屉里的喜欢、回去的床与想见的人。有些地方并不远，却仍然需要很多力气才能抵达。",
+    url: "article-exit-20261128.html",
+  },
+  {
     id: "untitled-20261127",
     title: "无题",
     tag: "一些思绪",
