@@ -633,3 +633,10 @@ Rollback:
 - 使用 AGENTS.md，读取 AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动时工作区干净。按手动验收覆盖规则未运行自动或视觉验收，现有预览未动，无提交/推送/部署。AGENTS.md 未修改。
 - 回滚：移除新文章及对应记录，恢复九页原数据缓存版本。
 
+
+## 2026-11-28 — Refine Exit article and metadata
+- 按用户指定文本调整 Exit 正文七处、四处摘要、杯底注释与侧栏标签；刷新九个数据消费者缓存。标题、日期、URL、分类和页面结构保持。
+- 在 AGENT_OP_CONTENT_PUBLISH.md 记录意识流摘要规则。读取 AGENTS.md、AGENT_BRIEF.md 及内容/Git 操作规则；本轮用户授权 diff、结构与链接检查、本地提交，未授权推送。
+- 回滚本次提交可恢复本轮文章、元数据和操作规则修改。
+
+- 检查结果：已检查完整 git diff；content.js 语法、diff 空白检查、非段落 HTML 结构对比与本页本地链接存在性检查通过。按项目偏好跳过浏览器视觉检查。

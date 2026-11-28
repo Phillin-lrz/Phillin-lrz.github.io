@@ -211,3 +211,6 @@ Update `AGENT_BRIEF.md` only for durable workflow-level facts, not every post.
 不要机械模仿其句式，应当学习其与全文之间的关系。
 
 本次更新的 11 篇文章也可以作为不同情感浓度的实例。
+
+## 意识流作品摘要
+- 只提取可直接观察到的场景与意象，不替作者解释作品，不推断现实背景。
