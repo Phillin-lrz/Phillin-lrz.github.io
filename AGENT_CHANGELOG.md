@@ -640,3 +640,9 @@ Rollback:
 - 回滚本次提交可恢复本轮文章、元数据和操作规则修改。
 
 - 检查结果：已检查完整 git diff；content.js 语法、diff 空白检查、非段落 HTML 结构对比与本页本地链接存在性检查通过。按项目偏好跳过浏览器视觉检查。
+
+## 2026-11-30 — 实验诊断学图文吐槽（本地）
+- 新增 gripe-lab-diagnostics-cramming.html 与专属 assets/gripe-thread.css，按「主帖＋原图＋两条自评」呈现；原朋友圈截图折叠保留，原图可直接点击查看。正文与自评保留原话，未扩写成文章。时间为本次入站时间，非从截图推定的原发布时间。
+- 两份用户图片原样复制至 assets/gripes/lab-diagnostics-cramming.jpg 与 lab-diagnostics-moments.png。BAR_GRIPES 新增入口；site.js 支持可选 detailLabel，旧条目仍默认「查看截图」。仅刷新 gripes.js / site.js 的 HTML 消费者缓存版本；共享 CSS、文章数据与其他资源版本不变。未引入依赖。
+- 遵循 AGENTS.md 手动验收覆盖规则：仅源代码阅读及编辑，未运行测试、语法检查、diff --check、浏览器、截图或其他自动验收；窄屏排版、图片尺寸及入口点击待用户手动确认。原预览未动，无提交／推送／部署；AGENTS.md 未修改。
+- 回滚：删除新详情页、专属 CSS 和两份图片；移除 BAR_GRIPES 对应条目、恢复 gripeItem 的旧链接文案及本次 site/gripes 缓存 URL，删除本次状态记录。保留其他已有修改。

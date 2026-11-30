@@ -549,7 +549,7 @@ function gripePageSize() {
 
 function gripeItem(item) {
   const detailLink = item.detailUrl
-    ? `<a class="gripe-detail-link" href="${escapeHtml(item.detailUrl)}">查看截图</a>`
+    ? `<a class="gripe-detail-link" href="${escapeHtml(item.detailUrl)}">${escapeHtml(item.detailLabel || "查看截图")}</a>`
     : "";
 
   return `

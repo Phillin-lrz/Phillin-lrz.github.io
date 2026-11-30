@@ -133,4 +133,12 @@ window.BAR_GRIPES = [
     emoji: "😮‍💨",
     publishedAt: "2026-11-13 14:58:11",
   },
+  {
+    text: "这个实验诊断学到底想要我干什么。",
+    mood: "复习中",
+    emoji: "🫠",
+    publishedAt: "2026-11-30 18:30:28",
+    detailUrl: "gripe-lab-diagnostics-cramming.html",
+    detailLabel: "看图与补充",
+  },
 ];

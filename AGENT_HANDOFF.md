@@ -177,3 +177,8 @@ For later ordinary publishing, start from `AGENT_BRIEF.md` and the matching oper
 - 全部 12 个栏目页的中文附句由标题下移到插图 figcaption，中文在上、英文酒名小字在下；原栏目介绍保留。figure 取消整体 aria-hidden，图片继续作为装饰性空 alt。纸境现引用独立 paper-plane.svg，并共用 section-art.css。
 - CSS 版本 bar-section-art-20261117-captions；上述三幅 SVG 版本 bar-section-art-20261117-refined，其余九幅仍为 coded。未改数据、正文或功能；已更新 brief、AGENT_SECTION_ART.md 和 AGENT_FICTION.md。
 - 使用 AGENTS.md、brief、视觉操作文件及必要 handoff／源码；仅作源代码和定向 Git diff 阅读，未运行自动或视觉验收。三幅实际观感与图下文字换行待用户人工确认；既有预览未动，无暂存／提交／推送／部署，AGENTS.md 未改。回滚快照为外部 section-art-before-captions.json，包含 12 页、共享插图 CSS 与两个旧 SVG，保留本轮之前的未提交工作。
+
+## 图文吐槽格式 — 2026-11-30
+- 本地新增 gripe-lab-diagnostics-cramming.html，采用主帖＋原图＋两条自评，原朋友圈截图在 details 中折叠。assets/gripe-thread.css 仅由此页加载，后续同类短帖可复用；吐槽不扩写成正式文章。
+- BAR_GRIPES 可选 detailLabel，默认仍为「查看截图」，新条目为「看图与补充」。当前消费者 gripes.js token：bar-gripe-20261130-cramming；site.js token：bar-site-20261130-gripe-label。其他资源 token 未改。
+- 用户手动验收，未运行自动／视觉验收；图文排版、窄屏及跳转待用户确认，保留现有预览，无 Git 写操作或部署。回滚见本次 changelog 条目。AGENTS.md 未改。

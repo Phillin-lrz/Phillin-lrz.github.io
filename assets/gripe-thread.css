@@ -1,0 +1,110 @@
+/* Optional photo + self-followups format, scoped to this gripe page family. */
+.gripe-thread-page .gripe-detail-shell {
+  width: min(700px, calc(100% - clamp(2rem, 7vw, 6rem)));
+}
+
+.gripe-thread-header {
+  padding-bottom: 24px;
+}
+
+.gripe-thread-header .mini-label {
+  margin: 0 0 18px;
+}
+
+.gripe-thread-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  color: var(--bar-quiet);
+  font-size: 12px;
+}
+
+.gripe-thread-page .gripe-thread-header h1 {
+  max-width: 18em;
+  margin: 18px 0 0;
+  font-size: clamp(25px, 4vw, 36px);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.gripe-thread-image {
+  width: min(100%, 440px);
+  margin: 0;
+}
+
+.gripe-thread-image a {
+  display: block;
+}
+
+.gripe-thread-image img,
+.gripe-thread-source img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+
+.gripe-thread-followups {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--bar-line);
+}
+
+.gripe-thread-followups h2 {
+  margin: 0 0 12px;
+  color: var(--bar-quiet);
+  font: 400 12px/1.8 var(--bar-sans);
+  letter-spacing: .08em;
+}
+
+.gripe-thread-replies {
+  margin: 0;
+  padding: clamp(16px, 3vw, 24px);
+  list-style: none;
+  border-left: 2px solid var(--bar-wine);
+  background: rgba(var(--bar-metal-rgb), .045);
+  color: var(--bar-reading);
+  font-size: 15px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.gripe-thread-replies p {
+  margin: 0;
+}
+
+.gripe-thread-afterthought {
+  margin-top: 16px;
+  padding: 14px 0 0 20px;
+  border-top: 1px solid var(--bar-line);
+}
+
+.gripe-thread-arrow {
+  display: inline-block;
+  margin-left: -20px;
+  width: 20px;
+  color: var(--bar-rose);
+}
+
+.gripe-thread-source {
+  margin-top: 26px;
+  color: var(--bar-quiet);
+  font-size: 12px;
+}
+
+.gripe-thread-source summary {
+  width: fit-content;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.gripe-thread-source img {
+  max-width: 592px;
+  margin-top: 12px;
+}
+
+.gripe-thread .gripe-detail-actions {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--bar-line);
+}
