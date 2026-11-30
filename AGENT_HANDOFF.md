@@ -182,3 +182,8 @@ For later ordinary publishing, start from `AGENT_BRIEF.md` and the matching oper
 - 本地新增 gripe-lab-diagnostics-cramming.html，采用主帖＋原图＋两条自评，原朋友圈截图在 details 中折叠。assets/gripe-thread.css 仅由此页加载，后续同类短帖可复用；吐槽不扩写成正式文章。
 - BAR_GRIPES 可选 detailLabel，默认仍为「查看截图」，新条目为「看图与补充」。当前消费者 gripes.js token：bar-gripe-20261130-cramming；site.js token：bar-site-20261130-gripe-label。其他资源 token 未改。
 - 用户手动验收，未运行自动／视觉验收；图文排版、窄屏及跳转待用户确认，保留现有预览，无 Git 写操作或部署。回滚见本次 changelog 条目。AGENTS.md 未改。
+
+## Pages 工作流本地修复 — 2026-11-30
+- 用户截图证实旧流程先找不到产物，重跑后出现两个同名产物。pages.yml 已拆为 build＋deploy，needs: build；上传名 github-pages-${{ github.run_id }}-${{ github.run_attempt }}，由 build job output 传给 deploy。仅重跑 deploy 不重新上传；全量重跑使用新名称。
+- 尚未提交／推送／触发任何远程运行；用户需将改动提交推送 main，以新运行使用新配置。旧 run 的重跑不会加载本次修复。不要宣称线上部署已成功。
+- 按用户手动验收规则仅做源码及 diff 阅读，无自动／浏览器验收。后端产物列表延迟仍可能出现，但新结构可单独重跑失败 deploy；旧运行中的重复产物未做删除或远程修改。详见本次 changelog；AGENTS.md 未改。

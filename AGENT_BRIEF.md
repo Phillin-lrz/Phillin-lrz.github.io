@@ -1,5 +1,10 @@
 # AGENT_BRIEF
 
+## Pages 产物查询与重跑修复 — 2026-11-30
+
+- `.github/workflows/pages.yml` 已本地拆为 build（打包上传）和 deploy（needs: build）两个 job，缓解同 job 上传后立即查询产物的可见性延迟。每次上传使用 `github-pages-${{ github.run_id }}-${{ github.run_attempt }}`，由 build output 将实际名称传给 deploy，避免重跑产生同名重复产物；只重跑 deploy 时不重新上传。
+- 仅本地修改，待用户提交／推送到 main 后由新运行生效。旧失败运行不会自动采用新配置；未执行自动验收或远程运行，无部署成功声明，仍可能受 GitHub 产物服务延迟影响。回滚为恢复原单 job 配置及默认产物名。AGENTS.md 未修改。
+
 ## 友链图标移除 — 2026-11-20
 
 - 已本地删除友链页指向 Pokersleep 的猫喝 Collins 图标及链接，同时移除专用 CSS 与旧 SVG；友链页保留普通 Tom Collins 酒标（与首页同款、不带外链）、栏目文字及其他友链。此决定取代旧记录中保留该猫图标及点击链接的要求。

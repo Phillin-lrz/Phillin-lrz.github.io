@@ -646,3 +646,10 @@ Rollback:
 - 两份用户图片原样复制至 assets/gripes/lab-diagnostics-cramming.jpg 与 lab-diagnostics-moments.png。BAR_GRIPES 新增入口；site.js 支持可选 detailLabel，旧条目仍默认「查看截图」。仅刷新 gripes.js / site.js 的 HTML 消费者缓存版本；共享 CSS、文章数据与其他资源版本不变。未引入依赖。
 - 遵循 AGENTS.md 手动验收覆盖规则：仅源代码阅读及编辑，未运行测试、语法检查、diff --check、浏览器、截图或其他自动验收；窄屏排版、图片尺寸及入口点击待用户手动确认。原预览未动，无提交／推送／部署；AGENTS.md 未修改。
 - 回滚：删除新详情页、专属 CSS 和两份图片；移除 BAR_GRIPES 对应条目、恢复 gripeItem 的旧链接文案及本次 site/gripes 缓存 URL，删除本次状态记录。保留其他已有修改。
+
+## 2026-11-30 — Pages 产物可见性与重跑重复问题（本地修复）
+- 根据用户截图：首次部署查询 github-pages 为 0，旧 job 重跑后变成同名产物 2 个。本地 pages.yml 原为单 job 依次打包／上传／部署，配置与上游 actions/deploy-pages#451 的时序问题高度一致；未读取用户仓库远程状态。
+- 将打包上传迁入 build，deploy 使用 needs: build 等待；产物名改为 github-pages-${{ github.run_id }}-${{ github.run_attempt }}，通过 build.outputs.artifact_name 传递。全量重跑时名称不同；只重跑失败的 deploy 时使用原 build 的已解析输出，不重复上传。保留原 action 版本、静态文件打包规则、权限、环境、触发条件和并发配置，无新依赖。
+- 仅源码阅读及定向 Git diff；按 AGENTS.md 手动验收规则未运行 YAML／语法／测试／浏览器／远程验收。两 job 可缓解首次查询过快，不保证消除 GitHub 后端可见性延迟。待用户提交并推送 main，以全新 workflow run 生效；旧运行仍执行旧配置。未暂存／提交／推送／触发运行，现有预览未动。
+- 更新 AGENT_BRIEF.md、AGENT_HANDOFF.md；AGENTS.md 未改。回滚：将 build 和 deploy 恢复成原单 deploy job，移除自定义产物名和输出传递，删除本次状态记录即可，保留其他内容修改。
+- 参考：https://github.com/actions/deploy-pages/issues/451 ；https://github.com/actions/upload-pages-artifact/blob/v3/action.yml ；https://github.com/actions/deploy-pages#inputs-
