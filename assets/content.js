@@ -2,6 +2,14 @@ window.BAR_TAGS = ["生活日志", "一些思绪", "种草安利", "吧台札记
 
 window.BAR_POSTS = [
   {
+    id: "goutong-20261207",
+    title: "够童",
+    tag: "一些思绪",
+    publishedAt: "2026-12-07",
+    summary: "从《梦田》与《幸福》写到愿望实现后的感受、反复确认幸福的疲惫，以及听歌、读书时那些无需解释的喜欢。",
+    url: "article-goutong-20261207.html",
+  },
+  {
     id: "exit-20261128",
     title: "Exit",
     tag: "一些思绪",

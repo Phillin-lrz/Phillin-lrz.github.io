@@ -653,3 +653,11 @@ Rollback:
 - 仅源码阅读及定向 Git diff；按 AGENTS.md 手动验收规则未运行 YAML／语法／测试／浏览器／远程验收。两 job 可缓解首次查询过快，不保证消除 GitHub 后端可见性延迟。待用户提交并推送 main，以全新 workflow run 生效；旧运行仍执行旧配置。未暂存／提交／推送／触发运行，现有预览未动。
 - 更新 AGENT_BRIEF.md、AGENT_HANDOFF.md；AGENTS.md 未改。回滚：将 build 和 deploy 恢复成原单 deploy job，移除自定义产物名和输出传递，删除本次状态记录即可，保留其他内容修改。
 - 参考：https://github.com/actions/deploy-pages/issues/451 ；https://github.com/actions/upload-pages-artifact/blob/v3/action.yml ；https://github.com/actions/deploy-pages#inputs-
+
+## 2026-12-07 — 《够童》本地加入一些思绪
+
+- 来源为用户提供的《够童-20261207.docx》，新增 article-goutong-20261207.html，日期 2026-12-07；保留原稿 44 个非空正文段落、文字和顺序，无图片，补写杯底注释：「我已经花了太多力气说服自己幸福，想把剩下的一点留给那些不用说服的喜欢。」
+- assets/content.js 新增 BAR_POSTS 条目；九个实际数据消费者（含 fiction.html）仅刷新 content.js 为 bar-content-20261207-goutong，文章正文页不加载该数据脚本。沿用现有正文模板，无样式或渲染逻辑修改。
+- 使用 AGENTS.md、AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动工作区干净，无需读取 handoff/todo 或更深历史。本条仅追加，不读取旧 changelog；AGENTS.md 未修改。
+- 按手动验收覆盖规则，未运行自动测试、语法检查、diff --check 或浏览器/视觉验收；正文排版及列表展示待用户手动验收。现有预览未动；无暂存、提交、推送或部署。
+- 回滚：删除新文章和对应 BAR_POSTS 条目，将九个消费者的 content.js token 恢复为 bar-content-20261128-exit-refine，并删除本记录；无指令文件变更需回滚。
