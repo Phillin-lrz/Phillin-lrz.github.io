@@ -2,6 +2,14 @@ window.BAR_TAGS = ["生活日志", "一些思绪", "种草安利", "吧台札记
 
 window.BAR_POSTS = [
   {
+    id: "yongbao-20261212",
+    title: "拥抱",
+    tag: "一些思绪",
+    publishedAt: "2026-12-12",
+    summary: "从窦靖童《拥抱》的编曲与人声，写到一段由黑白走向浓烈彩色的短片想象，以及那些在回忆里反复闪过的普通日子。",
+    url: "article-yongbao-20261212.html",
+  },
+  {
     id: "goutong-20261207",
     title: "够童",
     tag: "一些思绪",

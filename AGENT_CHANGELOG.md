@@ -661,3 +661,11 @@ Rollback:
 - 使用 AGENTS.md、AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动工作区干净，无需读取 handoff/todo 或更深历史。本条仅追加，不读取旧 changelog；AGENTS.md 未修改。
 - 按手动验收覆盖规则，未运行自动测试、语法检查、diff --check 或浏览器/视觉验收；正文排版及列表展示待用户手动验收。现有预览未动；无暂存、提交、推送或部署。
 - 回滚：删除新文章和对应 BAR_POSTS 条目，将九个消费者的 content.js token 恢复为 bar-content-20261128-exit-refine，并删除本记录；无指令文件变更需回滚。
+
+## 2026-12-12 — 《拥抱》本地加入一些思绪
+
+- 以用户提供的《拥抱-20261212.docx》为正文来源，新增 article-yongbao-20261212.html，日期 2026-12-12，保留 56 个非空正文段落、文字与顺序，无图片或表格；补杯底注释：「真想让那些再普通不过的日子，重新把我围住一会儿。」
+- assets/content.js 新增 BAR_POSTS 条目；九个实际数据消费者（含 fiction.html）仅刷新 content.js token 为 bar-content-20261212-yongbao。沿用现有文章模板，无样式/渲染逻辑修改，新正文页不加载 content.js。
+- 遵循 AGENTS.md，读取 AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动工作区干净，未读 handoff/todo 或更深历史；本记录仅追加，不读取旧 changelog。AGENTS.md 未修改，无指令文件回滚需求。
+- 按手动验收覆盖规则，未运行测试、语法检查、diff --check 或浏览器/视觉验收；正文排版与列表展示待用户手动确认。原有预览未动，未暂存、提交、推送或部署。
+- 回滚：删除新文章和对应 BAR_POSTS 条目，将九个消费者的 content.js token 恢复 bar-content-20261207-goutong，并移除此记录。
