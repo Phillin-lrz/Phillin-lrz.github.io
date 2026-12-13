@@ -2,6 +2,14 @@ window.BAR_TAGS = ["生活日志", "一些思绪", "种草安利", "吧台札记
 
 window.BAR_POSTS = [
   {
+    id: "thoughts-20261214",
+    title: "2026.12.14",
+    tag: "一些思绪",
+    publishedAt: "2026-12-14",
+    summary: "凌晨复习马原时，写下临近考试的害怕、对踏实学习的怀念，以及向GPT求助时想被理解、得到具体帮助的心情。",
+    url: "article-thoughts-20261214.html",
+  },
+  {
     id: "yongbao-20261212",
     title: "拥抱",
     tag: "一些思绪",
