@@ -677,3 +677,10 @@ Rollback:
 - 遵循 AGENTS.md，读取 AGENT_BRIEF.md、AGENT_OP_CONTENT_PUBLISH.md；启动工作区干净，未读 handoff/todo 或更深历史；本记录仅追加，不读取旧 changelog。AGENTS.md 未修改，无指令文件回滚需求。
 - 按手动验收覆盖规则，未运行测试、语法检查、diff --check 或浏览器/视觉验收；正文排版与列表展示待用户手动确认。现有预览未动，未暂存、提交、推送或部署。
 - 回滚：删除新文章和对应 BAR_POSTS 条目，将九个消费者的 content.js token 恢复 bar-content-20261212-yongbao，并移除此记录。
+
+## 2026-12-15 — 首页 On Repeat 歌曲索引
+
+- 原因：首页《暗涌》《空中飞人》是 span 普通文字而非链接；现分别链接 note-undercurrent.html、group-dou-03-kongzhongfeiren.html。
+- 新增《誓言》《改变》《拥抱》及对应正文链接，保留原六首顺序，计数改为 09 entries。仅修改 index.html 与本轮状态记录。
+- 使用 AGENTS.md；读取 AGENT_BRIEF.md、AGENT_OP_PLAYLISTS.md、AGENT_OP_FRONTEND_LOGIC.md，更新 brief 和本日志，未读取深层历史。仅作源代码定位，未运行自动测试、语法检查或浏览器视觉验收；布局换行与链接点击待用户手动验收。保留现有预览，无提交／推送／部署。
+- 回滚：恢复本轮 index.html 音乐索引和新增状态记录。AGENTS.md 未修改，无指令文件回滚事项。

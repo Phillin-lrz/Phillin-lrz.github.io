@@ -1,5 +1,10 @@
 # AGENT_BRIEF
 
+## 首页 On Repeat 歌曲索引 — 2026-12-15
+
+- `index.html` 的 On Repeat 更新为 9 首：《暗涌》由普通文字改为链接 `note-undercurrent.html`，《空中飞人》链接窦靖童专题对应正文；新增《誓言》《改变》《拥抱》，均链接各自正文，保留原六首顺序。
+- 仅修改本地静态索引；按手动验收规则未运行自动或视觉验收，新增条目的换行与点击效果待用户确认。未操作现有预览，未提交／推送／部署。回滚为恢复本轮首页音乐索引及本条记录；AGENTS.md 未修改。
+
 ## Pages 产物查询与重跑修复 — 2026-11-30
 
 - `.github/workflows/pages.yml` 已本地拆为 build（打包上传）和 deploy（needs: build）两个 job，缓解同 job 上传后立即查询产物的可见性延迟。每次上传使用 `github-pages-${{ github.run_id }}-${{ github.run_attempt }}`，由 build output 将实际名称传给 deploy，避免重跑产生同名重复产物；只重跑 deploy 时不重新上传。
