@@ -684,3 +684,12 @@ Rollback:
 - 新增《誓言》《改变》《拥抱》及对应正文链接，保留原六首顺序，计数改为 09 entries。仅修改 index.html 与本轮状态记录。
 - 使用 AGENTS.md；读取 AGENT_BRIEF.md、AGENT_OP_PLAYLISTS.md、AGENT_OP_FRONTEND_LOGIC.md，更新 brief 和本日志，未读取深层历史。仅作源代码定位，未运行自动测试、语法检查或浏览器视觉验收；布局换行与链接点击待用户手动验收。保留现有预览，无提交／推送／部署。
 - 回滚：恢复本轮 index.html 音乐索引和新增状态记录。AGENTS.md 未修改，无指令文件回滚事项。
+
+## 2026-12-15 — 《亲爱》加入纸境与 On Repeat
+
+- 来源：用户指定 Word《亲爱-20261215.docx》。新增 article-qinai-20261215.html，保留标题与 95 段正文；原稿无杯底注释，按全文提炼新增「想一起过的日子越具体，越舍不得只把它们留在梦里。」。
+- 新条目只加入 BAR_FICTION，日期 2026-12-15；沿用纸境正文、酒标、导航及返回纸境入口。首页 On Repeat 追加第 10 首「王菲 · 亲爱」，直接链接正文。
+- assets/content.js 的九个实际消费者（含 fiction.html）统一刷新为 bar-content-20261215-qinai；其他资源版本未变。
+- 使用 AGENTS.md，读取 AGENT_OP_CONTENT_PUBLISH.md、documents 技能及既有 brief、歌单／逻辑操作文件；查看当前 Git 状态和相关源文件，handoff 仅作延续参考，未读取深层历史。更新本日志，无新待办。
+- 未执行自动测试、语法检查、源文比对或浏览器视觉验收；正文排版和快捷链接点击留待用户手动验收。未操作预览，无提交／推送／部署。AGENTS.md 未修改。
+- 回滚：移除新增正文与 BAR_FICTION 条目、On Repeat 第 10 首，恢复计数及九页原 content.js 版本，移除本条记录。

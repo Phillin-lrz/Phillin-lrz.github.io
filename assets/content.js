@@ -526,6 +526,14 @@ window.BAR_NOTES = [
 // Paper Plane: independent catalogue; the original URLs and pair metadata are retained.
 window.BAR_FICTION = [
   {
+    id: "qinai-20261215",
+    title: "亲爱",
+    tag: "纸境",
+    publishedAt: "2026-12-15",
+    summary: "王菲的《亲爱》反复响起，庭院、昙花、散步的夜晚和未成行的旅行，延伸到一个光线很好的下午。",
+    url: "article-qinai-20261215.html",
+  },
+  {
     id: "ashes-of-time-20261016",
     title: "Ashes of Time",
     tag: "纸境",
